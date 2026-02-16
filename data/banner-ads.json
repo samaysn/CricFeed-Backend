@@ -1,0 +1,134 @@
+[
+  {
+    "adId": "ad_001",
+    "title": "Play Dream11",
+    "subtitle": "Win ₹1 Crore - Join Now!",
+    "imageUrl": "https://picsum.photos/seed/ad001/800/200",
+    "deepLink": "app://dream11/contest/123",
+    "sponsor": "Dream11",
+    "impressionTrackingUrl": "https://ads.example.com/impression/001",
+    "clickTrackingUrl": "https://ads.example.com/click/001",
+    "priority": 1
+  },
+  {
+    "adId": "ad_002",
+    "title": "CRED - Pay & Win",
+    "subtitle": "Pay with CRED, win rewards",
+    "imageUrl": "https://picsum.photos/seed/ad002/800/200",
+    "deepLink": "app://cred/offers",
+    "sponsor": "CRED",
+    "impressionTrackingUrl": "https://ads.example.com/impression/002",
+    "clickTrackingUrl": "https://ads.example.com/click/002",
+    "priority": 2
+  },
+  {
+    "adId": "ad_003",
+    "title": "MPL - Play Fantasy",
+    "subtitle": "Join India's biggest fantasy league",
+    "imageUrl": "https://picsum.photos/seed/ad003/800/200",
+    "deepLink": "app://mpl/fantasy",
+    "sponsor": "MPL",
+    "impressionTrackingUrl": "https://ads.example.com/impression/003",
+    "clickTrackingUrl": "https://ads.example.com/click/003",
+    "priority": 3
+  },
+  {
+    "adId": "ad_004",
+    "title": "PayTM First Games",
+    "subtitle": "Win real cash playing cricket games",
+    "imageUrl": "https://picsum.photos/seed/ad004/800/200",
+    "deepLink": "app://paytm/games",
+    "sponsor": "PayTM",
+    "impressionTrackingUrl": "https://ads.example.com/impression/004",
+    "clickTrackingUrl": "https://ads.example.com/click/004",
+    "priority": 4
+  },
+  {
+    "adId": "ad_005",
+    "title": "PhonePe Cricket Offers",
+    "subtitle": "Get cashback on every transaction",
+    "imageUrl": "https://picsum.photos/seed/ad005/800/200",
+    "deepLink": "app://phonepe/offers",
+    "sponsor": "PhonePe",
+    "impressionTrackingUrl": "https://ads.example.com/impression/005",
+    "clickTrackingUrl": "https://ads.example.com/click/005",
+    "priority": 5
+  },
+  {
+    "adId": "ad_006",
+    "title": "Swiggy Food Delivery",
+    "subtitle": "Order now and get 50% off",
+    "imageUrl": "https://picsum.photos/seed/ad006/800/200",
+    "deepLink": "app://swiggy/home",
+    "sponsor": "Swiggy",
+    "impressionTrackingUrl": "https://ads.example.com/impression/006",
+    "clickTrackingUrl": "https://ads.example.com/click/006",
+    "priority": 6
+  },
+  {
+    "adId": "ad_007",
+    "title": "Zomato - Food is Here",
+    "subtitle": "Free delivery on first order",
+    "imageUrl": "https://picsum.photos/seed/ad007/800/200",
+    "deepLink": "app://zomato/home",
+    "sponsor": "Zomato",
+    "impressionTrackingUrl": "https://ads.example.com/impression/007",
+    "clickTrackingUrl": "https://ads.example.com/click/007",
+    "priority": 7
+  },
+  {
+    "adId": "ad_008",
+    "title": "Flipkart Big Sale",
+    "subtitle": "Up to 70% off on electronics",
+    "imageUrl": "https://picsum.photos/seed/ad008/800/200",
+    "deepLink": "app://flipkart/sale",
+    "sponsor": "Flipkart",
+    "impressionTrackingUrl": "https://ads.example.com/impression/008",
+    "clickTrackingUrl": "https://ads.example.com/click/008",
+    "priority": 8
+  },
+  {
+    "adId": "ad_009",
+    "title": "Amazon Prime Day",
+    "subtitle": "Exclusive deals for prime members",
+    "imageUrl": "https://picsum.photos/seed/ad009/800/200",
+    "deepLink": "app://amazon/primeday",
+    "sponsor": "Amazon",
+    "impressionTrackingUrl": "https://ads.example.com/impression/009",
+    "clickTrackingUrl": "https://ads.example.com/click/009",
+    "priority": 9
+  },
+  {
+    "adId": "ad_010",
+    "title": "Myntra Fashion Sale",
+    "subtitle": "Trendy cricket merchandise",
+    "imageUrl": "https://picsum.photos/seed/ad010/800/200",
+    "deepLink": "app://myntra/cricket",
+    "sponsor": "Myntra",
+    "impressionTrackingUrl": "https://ads.example.com/impression/010",
+    "clickTrackingUrl": "https://ads.example.com/click/010",
+    "priority": 10
+  },
+  {
+    "adId": "ad_011",
+    "title": "BookMyShow IPL Tickets",
+    "subtitle": "Book your IPL match tickets now",
+    "imageUrl": "https://picsum.photos/seed/ad011/800/200",
+    "deepLink": "app://bookmyshow/ipl",
+    "sponsor": "BookMyShow",
+    "impressionTrackingUrl": "https://ads.example.com/impression/011",
+    "clickTrackingUrl": "https://ads.example.com/click/011",
+    "priority": 11
+  },
+  {
+    "adId": "ad_012",
+    "title": "Ola Cabs - Match Day Special",
+    "subtitle": "Flat 30% off on rides to stadium",
+    "imageUrl": "https://picsum.photos/seed/ad012/800/200",
+    "deepLink": "app://ola/offers",
+    "sponsor": "Ola",
+    "impressionTrackingUrl": "https://ads.example.com/impression/012",
+    "clickTrackingUrl": "https://ads.example.com/click/012",
+    "priority": 12
+  }
+]

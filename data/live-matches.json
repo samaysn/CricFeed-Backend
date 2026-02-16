@@ -1,0 +1,106 @@
+[
+  {
+    "matchId": 12345,
+    "title": "India vs Australia - 3rd Test",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "status": "LIVE",
+    "matchType": "Test",
+    "seriesName": "Border-Gavaskar Trophy 2026",
+    "team1": {
+      "name": "India",
+      "shortName": "IND",
+      "logo": "https://picsum.photos/seed/ind/100/100",
+      "score": "326/5",
+      "overs": "87.3",
+      "runRate": "3.72"
+    },
+    "team2": {
+      "name": "Australia",
+      "shortName": "AUS",
+      "logo": "https://picsum.photos/seed/aus/100/100",
+      "score": "197",
+      "overs": "61.2",
+      "runRate": "3.21"
+    },
+    "liveText": "India lead by 129 runs",
+    "currentBatsmen": [
+      { "name": "Virat Kohli", "runs": 45, "balls": 67, "fours": 6, "sixes": 1 },
+      { "name": "Ravindra Jadeja", "runs": 23, "balls": 31, "fours": 3, "sixes": 0 }
+    ],
+    "currentBowler": {
+      "name": "Pat Cummins",
+      "overs": "15.3",
+      "maidens": 3,
+      "runs": 52,
+      "wickets": 2
+    },
+    "lastWicket": "KL Rahul c Carey b Cummins 35 (54)",
+    "recentBalls": ["1", ".", "4", "1", ".", "2"],
+    "startedAt": "2026-02-10T04:00:00Z"
+  },
+  {
+    "matchId": 12350,
+    "title": "England vs New Zealand - 2nd T20I",
+    "venue": "Lord's, London",
+    "status": "INNINGS_BREAK",
+    "matchType": "T20I",
+    "seriesName": "England vs New Zealand T20I Series 2026",
+    "team1": {
+      "name": "England",
+      "shortName": "ENG",
+      "logo": "https://picsum.photos/seed/eng/100/100",
+      "score": "187/6",
+      "overs": "20.0",
+      "runRate": "9.35"
+    },
+    "team2": {
+      "name": "New Zealand",
+      "shortName": "NZ",
+      "logo": "https://picsum.photos/seed/nz/100/100",
+      "score": "0/0",
+      "overs": "0.0",
+      "runRate": "0.00"
+    },
+    "liveText": "England scored 187/6. NZ need 188 to win",
+    "startedAt": "2026-02-10T14:00:00Z"
+  },
+  {
+    "matchId": 12351,
+    "title": "Pakistan vs South Africa - 1st ODI",
+    "venue": "National Stadium, Karachi",
+    "status": "LIVE",
+    "matchType": "ODI",
+    "seriesName": "South Africa tour of Pakistan 2026",
+    "team1": {
+      "name": "Pakistan",
+      "shortName": "PAK",
+      "logo": "https://picsum.photos/seed/pak/100/100",
+      "score": "245/8",
+      "overs": "48.2",
+      "runRate": "5.07"
+    },
+    "team2": {
+      "name": "South Africa",
+      "shortName": "RSA",
+      "logo": "https://picsum.photos/seed/rsa/100/100",
+      "score": "-",
+      "overs": "-",
+      "runRate": "-"
+    },
+    "liveText": "Pakistan batting first",
+    "currentBatsmen": [
+      { "name": "Babar Azam", "runs": 78, "balls": 92, "fours": 8, "sixes": 2 },
+      { "name": "Shadab Khan", "runs": 12, "balls": 15, "fours": 1, "sixes": 0 }
+    ],
+    "currentBowler": {
+      "name": "Kagiso Rabada",
+      "overs": "9.2",
+      "maidens": 1,
+      "runs": 48,
+      "wickets": 3
+    },
+    "lastWicket": "Mohammad Rizwan b Rabada 34 (41)",
+    "recentBalls": ["1", "2", ".", "1", "1", "4"],
+    "startedAt": "2026-02-10T09:00:00Z"
+  }
+]

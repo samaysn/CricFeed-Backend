@@ -1,0 +1,452 @@
+[
+  {
+    "articleId": 5001,
+    "headline": "Rohit Sharma breaks Tendulkar's ODI century record",
+    "summary": "India captain scores his 50th ODI century in thrilling chase against New Zealand",
+    "imageUrl": "https://picsum.photos/seed/news5001/400/300",
+    "author": {
+      "name": "Cricbuzz Staff",
+      "avatar": "https://i.pravatar.cc/150?u=cricbuzz"
+    },
+    "publishedAt": "2026-02-10T10:30:00Z",
+    "category": "cricket_news",
+    "tags": ["India", "Rohit Sharma", "ODI", "Records"],
+    "readTimeMinutes": 3,
+    "viewCount": 125000
+  },
+  {
+    "articleId": 5002,
+    "headline": "Bumrah ruled out of England series with back injury",
+    "summary": "Star pacer suffers back injury during training, doubtful for upcoming matches",
+    "imageUrl": "https://picsum.photos/seed/news5002/400/300",
+    "author": {
+      "name": "PTI",
+      "avatar": "https://i.pravatar.cc/150?u=pti"
+    },
+    "publishedAt": "2026-02-10T07:30:00Z",
+    "category": "injury_update",
+    "tags": ["India", "Jasprit Bumrah", "Injury"],
+    "readTimeMinutes": 2,
+    "viewCount": 87000
+  },
+  {
+    "articleId": 5003,
+    "headline": "Australia names squad for Pakistan tour",
+    "summary": "Three uncapped players included in 15-member squad for Test series",
+    "imageUrl": "https://picsum.photos/seed/news5003/400/300",
+    "author": {
+      "name": "ESPN Cricinfo",
+      "avatar": "https://i.pravatar.cc/150?u=espn"
+    },
+    "publishedAt": "2026-02-09T15:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Australia", "Pakistan", "Squad Announcement"],
+    "readTimeMinutes": 4,
+    "viewCount": 56000
+  },
+  {
+    "articleId": 5004,
+    "headline": "Kohli's masterclass: All about the chase",
+    "summary": "Former India captain's technique and mental approach in successful chases analyzed",
+    "imageUrl": "https://picsum.photos/seed/news5004/400/300",
+    "author": {
+      "name": "Harsha Bhogle",
+      "avatar": "https://i.pravatar.cc/150?u=harsha"
+    },
+    "publishedAt": "2026-02-09T12:00:00Z",
+    "category": "opinion",
+    "tags": ["India", "Virat Kohli", "Analysis"],
+    "readTimeMinutes": 5,
+    "viewCount": 145000
+  },
+  {
+    "articleId": 5005,
+    "headline": "New Zealand wins thrilling T20 series against South Africa",
+    "summary": "Kiwis clinch series 2-1 with last-ball victory in Auckland",
+    "imageUrl": "https://picsum.photos/seed/news5005/400/300",
+    "author": {
+      "name": "Reuters",
+      "avatar": "https://i.pravatar.cc/150?u=reuters"
+    },
+    "publishedAt": "2026-02-09T09:00:00Z",
+    "category": "match_review",
+    "tags": ["New Zealand", "South Africa", "T20I"],
+    "readTimeMinutes": 3,
+    "viewCount": 78000
+  },
+  {
+    "articleId": 5006,
+    "headline": "IPL 2026: Mega auction date announced",
+    "summary": "BCCI confirms auction will be held in Mumbai on March 15-16",
+    "imageUrl": "https://picsum.photos/seed/news5006/400/300",
+    "author": {
+      "name": "Cricbuzz Staff",
+      "avatar": "https://i.pravatar.cc/150?u=cricbuzz"
+    },
+    "publishedAt": "2026-02-08T16:00:00Z",
+    "category": "cricket_news",
+    "tags": ["IPL", "Auction", "BCCI"],
+    "readTimeMinutes": 2,
+    "viewCount": 234000
+  },
+  {
+    "articleId": 5007,
+    "headline": "England's Anderson announces retirement from T20Is",
+    "summary": "Veteran pacer to focus on Test cricket for remainder of career",
+    "imageUrl": "https://picsum.photos/seed/news5007/400/300",
+    "author": {
+      "name": "Sky Sports",
+      "avatar": "https://i.pravatar.cc/150?u=skysports"
+    },
+    "publishedAt": "2026-02-08T11:30:00Z",
+    "category": "cricket_news",
+    "tags": ["England", "James Anderson", "Retirement"],
+    "readTimeMinutes": 3,
+    "viewCount": 92000
+  },
+  {
+    "articleId": 5008,
+    "headline": "Bangladesh upsets Afghanistan in Asia Cup qualifier",
+    "summary": "Tigers secure spot in main tournament with comprehensive victory",
+    "imageUrl": "https://picsum.photos/seed/news5008/400/300",
+    "author": {
+      "name": "PTI",
+      "avatar": "https://i.pravatar.cc/150?u=pti"
+    },
+    "publishedAt": "2026-02-07T14:45:00Z",
+    "category": "match_review",
+    "tags": ["Bangladesh", "Afghanistan", "Asia Cup"],
+    "readTimeMinutes": 4,
+    "viewCount": 43000
+  },
+  {
+    "articleId": 5009,
+    "headline": "Pakistan's Babar Azam reaches milestone",
+    "summary": "Becomes fastest Asian to 5000 ODI runs",
+    "imageUrl": "https://picsum.photos/seed/news5009/400/300",
+    "author": {
+      "name": "ESPN Cricinfo",
+      "avatar": "https://i.pravatar.cc/150?u=espn"
+    },
+    "publishedAt": "2026-02-07T10:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Pakistan", "Babar Azam", "Records"],
+    "readTimeMinutes": 3,
+    "viewCount": 98000
+  },
+  {
+    "articleId": 5010,
+    "headline": "Rain washes out India vs Sri Lanka opening match",
+    "summary": "No play possible in Mumbai as monsoon arrives early",
+    "imageUrl": "https://picsum.photos/seed/news5010/400/300",
+    "author": {
+      "name": "Cricbuzz Staff",
+      "avatar": "https://i.pravatar.cc/150?u=cricbuzz"
+    },
+    "publishedAt": "2026-02-06T18:00:00Z",
+    "category": "cricket_news",
+    "tags": ["India", "Sri Lanka", "Weather"],
+    "readTimeMinutes": 2,
+    "viewCount": 67000
+  },
+  {
+    "articleId": 5011,
+    "headline": "Why Australia's bowling attack is the best in the world",
+    "summary": "Deep analysis of Cummins-led pace battery's success across formats",
+    "imageUrl": "https://picsum.photos/seed/news5011/400/300",
+    "author": {
+      "name": "Michael Clarke",
+      "avatar": "https://i.pravatar.cc/150?u=clarke"
+    },
+    "publishedAt": "2026-02-06T13:00:00Z",
+    "category": "opinion",
+    "tags": ["Australia", "Bowling", "Analysis"],
+    "readTimeMinutes": 5,
+    "viewCount": 76000
+  },
+  {
+    "articleId": 5012,
+    "headline": "West Indies vs England: Preview and key battles",
+    "summary": "What to expect from the upcoming Test series in Caribbean",
+    "imageUrl": "https://picsum.photos/seed/news5012/400/300",
+    "author": {
+      "name": "Sky Sports",
+      "avatar": "https://i.pravatar.cc/150?u=skysports"
+    },
+    "publishedAt": "2026-02-05T16:30:00Z",
+    "category": "match_preview",
+    "tags": ["West Indies", "England", "Test"],
+    "readTimeMinutes": 4,
+    "viewCount": 54000
+  },
+  {
+    "articleId": 5013,
+    "headline": "South Africa's de Kock returns to Test cricket",
+    "summary": "Wicketkeeper-batsman makes surprise comeback for home series",
+    "imageUrl": "https://picsum.photos/seed/news5013/400/300",
+    "author": {
+      "name": "Reuters",
+      "avatar": "https://i.pravatar.cc/150?u=reuters"
+    },
+    "publishedAt": "2026-02-05T11:00:00Z",
+    "category": "cricket_news",
+    "tags": ["South Africa", "Quinton de Kock", "Comeback"],
+    "readTimeMinutes": 3,
+    "viewCount": 89000
+  },
+  {
+    "articleId": 5014,
+    "headline": "Sri Lanka names new T20I captain",
+    "summary": "Hasaranga to lead in shortest format, Karunaratne remains Test captain",
+    "imageUrl": "https://picsum.photos/seed/news5014/400/300",
+    "author": {
+      "name": "PTI",
+      "avatar": "https://i.pravatar.cc/150?u=pti"
+    },
+    "publishedAt": "2026-02-04T14:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Sri Lanka", "Captaincy", "T20I"],
+    "readTimeMinutes": 2,
+    "viewCount": 41000
+  },
+  {
+    "articleId": 5015,
+    "headline": "Afghanistan's Rashid Khan signs with Sydney Thunder",
+    "summary": "Star spinner joins BBL franchise for upcoming season",
+    "imageUrl": "https://picsum.photos/seed/news5015/400/300",
+    "author": {
+      "name": "ESPN Cricinfo",
+      "avatar": "https://i.pravatar.cc/150?u=espn"
+    },
+    "publishedAt": "2026-02-04T09:30:00Z",
+    "category": "transfer_news",
+    "tags": ["Afghanistan", "Rashid Khan", "BBL"],
+    "readTimeMinutes": 3,
+    "viewCount": 112000
+  },
+  {
+    "articleId": 5016,
+    "headline": "India's young guns shine in domestic cricket",
+    "summary": "Five uncapped players stake claim for national selection",
+    "imageUrl": "https://picsum.photos/seed/news5016/400/300",
+    "author": {
+      "name": "Cricbuzz Staff",
+      "avatar": "https://i.pravatar.cc/150?u=cricbuzz"
+    },
+    "publishedAt": "2026-02-03T17:00:00Z",
+    "category": "cricket_news",
+    "tags": ["India", "Domestic Cricket", "Youth"],
+    "readTimeMinutes": 4,
+    "viewCount": 58000
+  },
+  {
+    "articleId": 5017,
+    "headline": "Pakistan Cricket Board announces new pay structure",
+    "summary": "Central contracts for 20 players revealed with 30% increase",
+    "imageUrl": "https://picsum.photos/seed/news5017/400/300",
+    "author": {
+      "name": "Reuters",
+      "avatar": "https://i.pravatar.cc/150?u=reuters"
+    },
+    "publishedAt": "2026-02-03T12:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Pakistan", "PCB", "Contracts"],
+    "readTimeMinutes": 3,
+    "viewCount": 34000
+  },
+  {
+    "articleId": 5018,
+    "headline": "England's Stokes injury concern ahead of Ashes",
+    "summary": "All-rounder undergoes scan after knee complaint",
+    "imageUrl": "https://picsum.photos/seed/news5018/400/300",
+    "author": {
+      "name": "Sky Sports",
+      "avatar": "https://i.pravatar.cc/150?u=skysports"
+    },
+    "publishedAt": "2026-02-02T15:30:00Z",
+    "category": "injury_update",
+    "tags": ["England", "Ben Stokes", "Injury"],
+    "readTimeMinutes": 2,
+    "viewCount": 103000
+  },
+  {
+    "articleId": 5019,
+    "headline": "New Zealand announces women's cricket pay parity",
+    "summary": "Black Caps become first cricket board to offer equal pay",
+    "imageUrl": "https://picsum.photos/seed/news5019/400/300",
+    "author": {
+      "name": "ESPN Cricinfo",
+      "avatar": "https://i.pravatar.cc/150?u=espn"
+    },
+    "publishedAt": "2026-02-02T10:00:00Z",
+    "category": "cricket_news",
+    "tags": ["New Zealand", "Women's Cricket", "Pay Equity"],
+    "readTimeMinutes": 4,
+    "viewCount": 87000
+  },
+  {
+    "articleId": 5020,
+    "headline": "Australia's Smith closes in on 10,000 Test runs",
+    "summary": "Legendary batsman needs 78 more runs to join elite club",
+    "imageUrl": "https://picsum.photos/seed/news5020/400/300",
+    "author": {
+      "name": "Cricbuzz Staff",
+      "avatar": "https://i.pravatar.cc/150?u=cricbuzz"
+    },
+    "publishedAt": "2026-02-01T16:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Australia", "Steve Smith", "Records"],
+    "readTimeMinutes": 3,
+    "viewCount": 94000
+  },
+  {
+    "articleId": 5021,
+    "headline": "India vs Australia: The greatest Test rivalry?",
+    "summary": "Looking back at most memorable moments from Border-Gavaskar Trophy",
+    "imageUrl": "https://picsum.photos/seed/news5021/400/300",
+    "author": {
+      "name": "Harsha Bhogle",
+      "avatar": "https://i.pravatar.cc/150?u=harsha"
+    },
+    "publishedAt": "2026-02-01T11:00:00Z",
+    "category": "opinion",
+    "tags": ["India", "Australia", "Test Cricket"],
+    "readTimeMinutes": 6,
+    "viewCount": 167000
+  },
+  {
+    "articleId": 5022,
+    "headline": "Bangladesh captain Shakib Al Hasan announces ODI retirement",
+    "summary": "All-rounder to continue playing Tests and T20Is",
+    "imageUrl": "https://picsum.photos/seed/news5022/400/300",
+    "author": {
+      "name": "PTI",
+      "avatar": "https://i.pravatar.cc/150?u=pti"
+    },
+    "publishedAt": "2026-01-31T14:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Bangladesh", "Shakib Al Hasan", "Retirement"],
+    "readTimeMinutes": 3,
+    "viewCount": 71000
+  },
+  {
+    "articleId": 5023,
+    "headline": "South Africa's Rabada takes 300th Test wicket",
+    "summary": "Fast bowler becomes youngest South African to reach milestone",
+    "imageUrl": "https://picsum.photos/seed/news5023/400/300",
+    "author": {
+      "name": "Reuters",
+      "avatar": "https://i.pravatar.cc/150?u=reuters"
+    },
+    "publishedAt": "2026-01-31T09:30:00Z",
+    "category": "cricket_news",
+    "tags": ["South Africa", "Kagiso Rabada", "Records"],
+    "readTimeMinutes": 3,
+    "viewCount": 82000
+  },
+  {
+    "articleId": 5024,
+    "headline": "England's Brook: The next big thing in Test cricket",
+    "summary": "Young batsman's rapid rise analyzed by former captains",
+    "imageUrl": "https://picsum.photos/seed/news5024/400/300",
+    "author": {
+      "name": "Michael Vaughan",
+      "avatar": "https://i.pravatar.cc/150?u=vaughan"
+    },
+    "publishedAt": "2026-01-30T15:00:00Z",
+    "category": "opinion",
+    "tags": ["England", "Harry Brook", "Analysis"],
+    "readTimeMinutes": 5,
+    "viewCount": 64000
+  },
+  {
+    "articleId": 5025,
+    "headline": "Pakistan vs West Indies T20 series postponed",
+    "summary": "Security concerns force PCB to reschedule series to June",
+    "imageUrl": "https://picsum.photos/seed/news5025/400/300",
+    "author": {
+      "name": "ESPN Cricinfo",
+      "avatar": "https://i.pravatar.cc/150?u=espn"
+    },
+    "publishedAt": "2026-01-30T10:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Pakistan", "West Indies", "Schedule"],
+    "readTimeMinutes": 2,
+    "viewCount": 45000
+  },
+  {
+    "articleId": 5026,
+    "headline": "Afghanistan qualifies for T20 World Cup 2026",
+    "summary": "Historic win over Bangladesh seals spot in tournament",
+    "imageUrl": "https://picsum.photos/seed/news5026/400/300",
+    "author": {
+      "name": "Cricbuzz Staff",
+      "avatar": "https://i.pravatar.cc/150?u=cricbuzz"
+    },
+    "publishedAt": "2026-01-29T17:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Afghanistan", "T20 World Cup", "Qualification"],
+    "readTimeMinutes": 3,
+    "viewCount": 56000
+  },
+  {
+    "articleId": 5027,
+    "headline": "India's domestic cricket gets major overhaul",
+    "summary": "BCCI announces new tournament structure for 2026-27 season",
+    "imageUrl": "https://picsum.photos/seed/news5027/400/300",
+    "author": {
+      "name": "PTI",
+      "avatar": "https://i.pravatar.cc/150?u=pti"
+    },
+    "publishedAt": "2026-01-29T12:00:00Z",
+    "category": "cricket_news",
+    "tags": ["India", "BCCI", "Domestic Cricket"],
+    "readTimeMinutes": 4,
+    "viewCount": 38000
+  },
+  {
+    "articleId": 5028,
+    "headline": "Sri Lanka's Mendis banned for two matches",
+    "summary": "Bowler penalized for breaching ICC code of conduct",
+    "imageUrl": "https://picsum.photos/seed/news5028/400/300",
+    "author": {
+      "name": "Reuters",
+      "avatar": "https://i.pravatar.cc/150?u=reuters"
+    },
+    "publishedAt": "2026-01-28T16:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Sri Lanka", "ICC", "Suspension"],
+    "readTimeMinutes": 2,
+    "viewCount": 29000
+  },
+  {
+    "articleId": 5029,
+    "headline": "Australia's Warner confirms Test retirement date",
+    "summary": "Opener to hang up boots after final home series",
+    "imageUrl": "https://picsum.photos/seed/news5029/400/300",
+    "author": {
+      "name": "ESPN Cricinfo",
+      "avatar": "https://i.pravatar.cc/150?u=espn"
+    },
+    "publishedAt": "2026-01-28T11:00:00Z",
+    "category": "cricket_news",
+    "tags": ["Australia", "David Warner", "Retirement"],
+    "readTimeMinutes": 3,
+    "viewCount": 118000
+  },
+  {
+    "articleId": 5030,
+    "headline": "New Zealand unveils new Test cricket whites",
+    "summary": "Iconic black caps remain, but jersey gets modern update",
+    "imageUrl": "https://picsum.photos/seed/news5030/400/300",
+    "author": {
+      "name": "Cricbuzz Staff",
+      "avatar": "https://i.pravatar.cc/150?u=cricbuzz"
+    },
+    "publishedAt": "2026-01-27T14:00:00Z",
+    "category": "cricket_news",
+    "tags": ["New Zealand", "Kit", "Design"],
+    "readTimeMinutes": 2,
+    "viewCount": 31000
+  }
+]

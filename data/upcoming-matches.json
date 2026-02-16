@@ -1,0 +1,382 @@
+[
+  {
+    "matchId": 12400,
+    "title": "India vs Sri Lanka - 1st T20I",
+    "venue": "Wankhede Stadium, Mumbai",
+    "startTime": "2026-02-11T14:30:00Z",
+    "team1": {
+      "name": "India",
+      "shortName": "IND",
+      "logo": "https://picsum.photos/seed/ind/100/100"
+    },
+    "team2": {
+      "name": "Sri Lanka",
+      "shortName": "SL",
+      "logo": "https://picsum.photos/seed/sl/100/100"
+    },
+    "matchType": "T20I",
+    "seriesName": "Sri Lanka tour of India 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12401,
+    "title": "Australia vs West Indies - 1st Test",
+    "venue": "MCG, Melbourne",
+    "startTime": "2026-02-12T00:00:00Z",
+    "team1": {
+      "name": "Australia",
+      "shortName": "AUS",
+      "logo": "https://picsum.photos/seed/aus/100/100"
+    },
+    "team2": {
+      "name": "West Indies",
+      "shortName": "WI",
+      "logo": "https://picsum.photos/seed/wi/100/100"
+    },
+    "matchType": "Test",
+    "seriesName": "West Indies tour of Australia 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12402,
+    "title": "England vs Bangladesh - 2nd ODI",
+    "venue": "The Oval, London",
+    "startTime": "2026-02-13T10:00:00Z",
+    "team1": {
+      "name": "England",
+      "shortName": "ENG",
+      "logo": "https://picsum.photos/seed/eng/100/100"
+    },
+    "team2": {
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "logo": "https://picsum.photos/seed/ban/100/100"
+    },
+    "matchType": "ODI",
+    "seriesName": "Bangladesh tour of England 2026",
+    "isNotificationSet": true
+  },
+  {
+    "matchId": 12403,
+    "title": "Pakistan vs Afghanistan - 1st T20I",
+    "venue": "Gaddafi Stadium, Lahore",
+    "startTime": "2026-02-14T15:00:00Z",
+    "team1": {
+      "name": "Pakistan",
+      "shortName": "PAK",
+      "logo": "https://picsum.photos/seed/pak/100/100"
+    },
+    "team2": {
+      "name": "Afghanistan",
+      "shortName": "AFG",
+      "logo": "https://picsum.photos/seed/afg/100/100"
+    },
+    "matchType": "T20I",
+    "seriesName": "Afghanistan tour of Pakistan 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12404,
+    "title": "New Zealand vs South Africa - 3rd Test",
+    "venue": "Eden Park, Auckland",
+    "startTime": "2026-02-15T22:00:00Z",
+    "team1": {
+      "name": "New Zealand",
+      "shortName": "NZ",
+      "logo": "https://picsum.photos/seed/nz/100/100"
+    },
+    "team2": {
+      "name": "South Africa",
+      "shortName": "RSA",
+      "logo": "https://picsum.photos/seed/rsa/100/100"
+    },
+    "matchType": "Test",
+    "seriesName": "South Africa tour of New Zealand 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12405,
+    "title": "India vs Sri Lanka - 2nd T20I",
+    "venue": "Eden Gardens, Kolkata",
+    "startTime": "2026-02-16T14:30:00Z",
+    "team1": {
+      "name": "India",
+      "shortName": "IND",
+      "logo": "https://picsum.photos/seed/ind/100/100"
+    },
+    "team2": {
+      "name": "Sri Lanka",
+      "shortName": "SL",
+      "logo": "https://picsum.photos/seed/sl/100/100"
+    },
+    "matchType": "T20I",
+    "seriesName": "Sri Lanka tour of India 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12406,
+    "title": "Australia vs West Indies - 2nd Test",
+    "venue": "SCG, Sydney",
+    "startTime": "2026-02-18T00:00:00Z",
+    "team1": {
+      "name": "Australia",
+      "shortName": "AUS",
+      "logo": "https://picsum.photos/seed/aus/100/100"
+    },
+    "team2": {
+      "name": "West Indies",
+      "shortName": "WI",
+      "logo": "https://picsum.photos/seed/wi/100/100"
+    },
+    "matchType": "Test",
+    "seriesName": "West Indies tour of Australia 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12407,
+    "title": "England vs Bangladesh - 3rd ODI",
+    "venue": "Old Trafford, Manchester",
+    "startTime": "2026-02-19T10:00:00Z",
+    "team1": {
+      "name": "England",
+      "shortName": "ENG",
+      "logo": "https://picsum.photos/seed/eng/100/100"
+    },
+    "team2": {
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "logo": "https://picsum.photos/seed/ban/100/100"
+    },
+    "matchType": "ODI",
+    "seriesName": "Bangladesh tour of England 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12408,
+    "title": "Pakistan vs Afghanistan - 2nd T20I",
+    "venue": "National Stadium, Karachi",
+    "startTime": "2026-02-20T15:00:00Z",
+    "team1": {
+      "name": "Pakistan",
+      "shortName": "PAK",
+      "logo": "https://picsum.photos/seed/pak/100/100"
+    },
+    "team2": {
+      "name": "Afghanistan",
+      "shortName": "AFG",
+      "logo": "https://picsum.photos/seed/afg/100/100"
+    },
+    "matchType": "T20I",
+    "seriesName": "Afghanistan tour of Pakistan 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12409,
+    "title": "India vs Sri Lanka - 3rd T20I",
+    "venue": "M. Chinnaswamy Stadium, Bangalore",
+    "startTime": "2026-02-21T14:30:00Z",
+    "team1": {
+      "name": "India",
+      "shortName": "IND",
+      "logo": "https://picsum.photos/seed/ind/100/100"
+    },
+    "team2": {
+      "name": "Sri Lanka",
+      "shortName": "SL",
+      "logo": "https://picsum.photos/seed/sl/100/100"
+    },
+    "matchType": "T20I",
+    "seriesName": "Sri Lanka tour of India 2026",
+    "isNotificationSet": true
+  },
+  {
+    "matchId": 12410,
+    "title": "South Africa vs England - 1st Test",
+    "venue": "Centurion",
+    "startTime": "2026-02-22T08:00:00Z",
+    "team1": {
+      "name": "South Africa",
+      "shortName": "RSA",
+      "logo": "https://picsum.photos/seed/rsa/100/100"
+    },
+    "team2": {
+      "name": "England",
+      "shortName": "ENG",
+      "logo": "https://picsum.photos/seed/eng/100/100"
+    },
+    "matchType": "Test",
+    "seriesName": "England tour of South Africa 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12411,
+    "title": "Australia vs India - 1st ODI",
+    "venue": "Adelaide Oval",
+    "startTime": "2026-02-24T08:30:00Z",
+    "team1": {
+      "name": "Australia",
+      "shortName": "AUS",
+      "logo": "https://picsum.photos/seed/aus/100/100"
+    },
+    "team2": {
+      "name": "India",
+      "shortName": "IND",
+      "logo": "https://picsum.photos/seed/ind/100/100"
+    },
+    "matchType": "ODI",
+    "seriesName": "India tour of Australia 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12412,
+    "title": "West Indies vs New Zealand - 1st T20I",
+    "venue": "Kensington Oval, Barbados",
+    "startTime": "2026-02-25T18:00:00Z",
+    "team1": {
+      "name": "West Indies",
+      "shortName": "WI",
+      "logo": "https://picsum.photos/seed/wi/100/100"
+    },
+    "team2": {
+      "name": "New Zealand",
+      "shortName": "NZ",
+      "logo": "https://picsum.photos/seed/nz/100/100"
+    },
+    "matchType": "T20I",
+    "seriesName": "New Zealand tour of West Indies 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12413,
+    "title": "Pakistan vs Bangladesh - 1st Test",
+    "venue": "Rawalpindi Cricket Stadium",
+    "startTime": "2026-02-26T05:00:00Z",
+    "team1": {
+      "name": "Pakistan",
+      "shortName": "PAK",
+      "logo": "https://picsum.photos/seed/pak/100/100"
+    },
+    "team2": {
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "logo": "https://picsum.photos/seed/ban/100/100"
+    },
+    "matchType": "Test",
+    "seriesName": "Bangladesh tour of Pakistan 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12414,
+    "title": "Sri Lanka vs Afghanistan - 1st ODI",
+    "venue": "R. Premadasa Stadium, Colombo",
+    "startTime": "2026-02-27T09:30:00Z",
+    "team1": {
+      "name": "Sri Lanka",
+      "shortName": "SL",
+      "logo": "https://picsum.photos/seed/sl/100/100"
+    },
+    "team2": {
+      "name": "Afghanistan",
+      "shortName": "AFG",
+      "logo": "https://picsum.photos/seed/afg/100/100"
+    },
+    "matchType": "ODI",
+    "seriesName": "Afghanistan tour of Sri Lanka 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12415,
+    "title": "Australia vs India - 2nd ODI",
+    "venue": "MCG, Melbourne",
+    "startTime": "2026-02-28T08:30:00Z",
+    "team1": {
+      "name": "Australia",
+      "shortName": "AUS",
+      "logo": "https://picsum.photos/seed/aus/100/100"
+    },
+    "team2": {
+      "name": "India",
+      "shortName": "IND",
+      "logo": "https://picsum.photos/seed/ind/100/100"
+    },
+    "matchType": "ODI",
+    "seriesName": "India tour of Australia 2026",
+    "isNotificationSet": true
+  },
+  {
+    "matchId": 12416,
+    "title": "South Africa vs England - 2nd Test",
+    "venue": "Newlands, Cape Town",
+    "startTime": "2026-03-01T08:00:00Z",
+    "team1": {
+      "name": "South Africa",
+      "shortName": "RSA",
+      "logo": "https://picsum.photos/seed/rsa/100/100"
+    },
+    "team2": {
+      "name": "England",
+      "shortName": "ENG",
+      "logo": "https://picsum.photos/seed/eng/100/100"
+    },
+    "matchType": "Test",
+    "seriesName": "England tour of South Africa 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12417,
+    "title": "West Indies vs New Zealand - 2nd T20I",
+    "venue": "Queen's Park Oval, Trinidad",
+    "startTime": "2026-03-02T18:00:00Z",
+    "team1": {
+      "name": "West Indies",
+      "shortName": "WI",
+      "logo": "https://picsum.photos/seed/wi/100/100"
+    },
+    "team2": {
+      "name": "New Zealand",
+      "shortName": "NZ",
+      "logo": "https://picsum.photos/seed/nz/100/100"
+    },
+    "matchType": "T20I",
+    "seriesName": "New Zealand tour of West Indies 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12418,
+    "title": "Pakistan vs Bangladesh - 2nd Test",
+    "venue": "National Stadium, Karachi",
+    "startTime": "2026-03-04T05:00:00Z",
+    "team1": {
+      "name": "Pakistan",
+      "shortName": "PAK",
+      "logo": "https://picsum.photos/seed/pak/100/100"
+    },
+    "team2": {
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "logo": "https://picsum.photos/seed/ban/100/100"
+    },
+    "matchType": "Test",
+    "seriesName": "Bangladesh tour of Pakistan 2026",
+    "isNotificationSet": false
+  },
+  {
+    "matchId": 12419,
+    "title": "Sri Lanka vs Afghanistan - 2nd ODI",
+    "venue": "Pallekele International Cricket Stadium",
+    "startTime": "2026-03-05T09:30:00Z",
+    "team1": {
+      "name": "Sri Lanka",
+      "shortName": "SL",
+      "logo": "https://picsum.photos/seed/sl/100/100"
+    },
+    "team2": {
+      "name": "Afghanistan",
+      "shortName": "AFG",
+      "logo": "https://picsum.photos/seed/afg/100/100"
+    },
+    "matchType": "ODI",
+    "seriesName": "Afghanistan tour of Sri Lanka 2026",
+    "isNotificationSet": false
+  }
+]
